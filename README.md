@@ -11,7 +11,7 @@ Notes from upgrading the Harman Kardon system (option **S674**) in my **BMW G60 
 
 Honestly, the stock Harman Kardon system is a letdown. It's tuned to impress on a test drive at moderate volume, and it fooled me too. In daily use, especially at higher volume, it fell apart: the bass was either missing or too low and boomy. Part of the reason is the RAM's volume-dependent loudness. It piles on bass at low volume and takes it away as you turn up (see [DSP setup](docs/dsp-subs.md)).
 
-On paper there isn't much "premium" in it either. Harman Kardon lists the 5 Series system as [205 W and 12 speakers](https://kh.harmankardon.com/bmw.html), and S674 is reported to use [the same amp class and channel count as the cheaper HiFi option (S676)](https://www.bimmer-tech.net/blog/item/39-harman-kardon-vs-hi-fi-vs-standard-audio-for-bmw). Even BMW's own name gives it away: in my car's equipment list the option is called **HiFi System Harman Kardon (0674)**. The BMW parts catalogue (ETK) for the G60 tells the same story. It has only three speaker groups for the front doors: **Stereo** (base), **HiFi System** (= Harman Kardon) and **Top-HiFi** (= Bowers & Wilkins). There is no separate "Harman Kardon" group. My guess: it's the HiFi system with HK branding and a different EQ in the RAM.
+On paper there isn't much "premium" in it either. Harman Kardon lists the 5 Series system as [205 W and 12 speakers](https://kh.harmankardon.com/bmw.html), and S674 is reported to use [the same amp class and channel count as the cheaper HiFi option (S676)](https://www.bimmer-tech.net/blog/item/39-harman-kardon-vs-hi-fi-vs-standard-audio-for-bmw). My guess: it's the G30 HiFi system with HK branding and a different EQ in the RAM.
 
 ## Part 1: under-seat subwoofers + DSP amplifier
 
