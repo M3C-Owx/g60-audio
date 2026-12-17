@@ -11,7 +11,7 @@ ISTA has repair instructions with pictures for this. Search for front seat remov
 
 1. Undo the seat mounting bolts: **4 screws**.
 2. Fold the backrest forward.
-3. Slide the seat back and tilt the whole seat backwards. It doesn't have to come out of the car; it only needs to clear the area in front of the sub.
+3. Move the seat to roughly the **middle** of its travel, so the cushion doesn't catch on the dashboard / glovebox area when you tilt it. Then tilt the whole seat backwards. It doesn't have to come out of the car; it only needs to clear the area in front of the sub.
 4. Remove the sub cover (grille): **4 screws**.
 5. Remove the subwoofer: **4 screws**. Unplug the connector.
 6. Fit the Helix, plug it in, screw it down, refit the cover.
