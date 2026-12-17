@@ -1,0 +1,32 @@
+site_name: BMW G60 – HK audio upgrade
+site_description: DIY under-seat subwoofers and DSP amplifier in a BMW G60 520d mild hybrid (Harman Kardon S674)
+repo_url: https://github.com/M3C-Owx/g60-audio
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: light blue
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - pymdownx.details
+  - pymdownx.superfences
+
+nav:
+  - Home: index.md
+  - Parts & tools: parts.md
+  - Part 1 – Subs + amp:
+      - Subwoofer swap: subwoofers.md
+      - Power: power.md
+      - Amp mounting: amp-mount.md
+      - RAM harness: harness.md
+      - DSP setup (subs): dsp-subs.md
+  - Lessons learned: lessons.md
