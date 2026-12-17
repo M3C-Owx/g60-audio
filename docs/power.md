@@ -32,7 +32,7 @@ There was no free terminal for an extra cable at the 12 V post next to the 48 V 
 
 ## Cable routing
 
-The 12 V post is on the **right** side of the trunk and the amp on the **left**, so the + cable runs across under the trunk floor.
+The 12 V post sits in the **well under the trunk floor**, to the right of the 48 V battery. The amp is behind the **left** trunk side trim, so the + cable runs from the well across to the left side, under the floor.
 
 Under the floor there are a few **empty holes** in the body. I pushed **cable ties with a fir-tree clip** (push-mount ties, for 6.0–6.5 mm holes, 200 mm long) into them and used them to hold the cable along the way. They hold fine; a clip ~1 mm thicker would probably sit even tighter.
 
