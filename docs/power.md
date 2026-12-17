@@ -6,6 +6,18 @@
 !!! danger "48 V"
     Only touch the **12 V** post. Never touch the 48 V battery's own terminals or cables.
 
+## Before you start
+
+I did all the power work with the **car asleep** and the **fuse removed** from the amp's + cable. I never disconnected any factory cables from the 12 V post. I only loosened the nut and added my ring terminal (see below).
+
+**Putting the car to sleep (Digital Key on the phone):**
+
+1. Unlock the car and open the trunk.
+2. On the phone, turn off **Bluetooth** and, to be sure, **UWB** too, so the car can't detect the key and wake up.
+3. Wait until the **hazard light button backlight goes off**. The car is now asleep.
+
+Insert the fuse **last**, after everything is connected.
+
 ## 12 V positive
 
 There was no free terminal for an extra cable at the 12 V post next to the 48 V battery, so I did this:
