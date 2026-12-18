@@ -20,10 +20,10 @@
 | Part | Qty | Notes |
 |---|---|---|
 | Corrugated loom (split conduit) | ~3 m | Protects the power cable, so the insulation doesn't wear through over time |
-| Cable ties with fir-tree clip (push mount) | ~10 | For 6.0–6.5 mm holes, 200 mm. Hold the + cable in the empty holes under the trunk floor. See [Power](power.md) |
-| OEM BMW booster bracket (holder booster) | 1 | BMW **65155A308E8**. The easy way to mount the amp; you can also make your own bracket. See [Amp mounting](amp-mount.md) |
+| Cable ties with fir-tree clip (push mount) | ~10 | Any that fit the empty holes under the trunk floor (mine were for 6.0–6.5 mm holes). Hold the + cable in place. See [Power](power.md) |
+| OEM BMW booster bracket (holder booster) | 1 | BMW **65155A308E8**. The easy way to mount the amp; you can also make your own bracket. See [Bench prep](bench-prep.md) |
 | Fabric harness tape | 1 roll | I wrapped the cables between amp and RAM into one neat bundle |
-| USB-C extension (male/female) | 1 | Brings the DSP's USB port out, so you can connect the laptop without removing the trim |
+| USB-C extension (male/female) | 1 | Brings the DSP's USB port out, so you can connect the laptop with the trim closed. I did the input gain setup this way |
 
 ## Tools
 
@@ -31,7 +31,12 @@
 - Drill (optional: for the amp bracket)
 - Crimping tool for the 42-pin terminals, soldering iron, heat shrink
 - Multimeter
+- 12 V bench power supply (~1.5 A is enough), for configuring the amp at home
 - Laptop with **DSP PC-Tool** (Match / Audiotec Fischer)
 - USB stick with the Audiotec Fischer test tones (for input gain setup)
 - Optional but strongly recommended: a USB measurement mic + REW. I used an Eversolo EM-01.
 - Access to **ISTA**, for seat removal steps, torque values and wiring diagrams for your VIN
+
+---
+
+**Next step →** [Bench prep](bench-prep.md)

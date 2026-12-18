@@ -8,3 +8,7 @@
 - **Check headroom at full volume** with the most compressed tracks you own. Watch Peak Hold, not your ears.
 - **Auto-EQ isn't magic.** Manual EQ with a few gentle filters, based on measurements, sounded far better.
 - **A symmetric two-seat tune** (linked L/R pairs, symmetric delays) worked better for me than a driver-only time alignment, which gave me a "plugged ear" feeling.
+
+---
+
+**← Back to** [Home](index.md)

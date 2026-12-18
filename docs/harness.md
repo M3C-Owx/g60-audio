@@ -1,6 +1,6 @@
 # RAM harness (42-pin bypass)
 
-The goal: get every speaker signal from the RAM into the amp, and the amp outputs back to the car's speaker wires, **without cutting the factory harness**.
+The goal: get every speaker signal from the RAM into the amp, and the amp outputs back to the car's speaker wires, **without cutting the factory harness**. You build this at home.
 
 ## How it works
 
@@ -15,9 +15,21 @@ Unplug the extension and the car is back to stock.
 
 | Option | Cost | Effort |
 |---|---|---|
-| Ready-made 42-pin extension from AliExpress, cut only the speaker lines in the extension *(what I did)* | ~45 € | Medium |
+| Ready-made 42-pin extension from AliExpress, speaker lines cut and extended *(what I did)* | ~45 € | Medium |
 | Buy just the male + female housings and terminals, then crimp/solder everything 1:1 yourself and leave out the speaker lines | Cheapest | Most work |
 | Amp-specific plug-and-play harness, or a universal "add-a-sub" style harness | Most expensive | Least work |
+
+## How I built it
+
+1. Take the ready-made 42-pin extension.
+2. For each speaker pair (see the pin map below), **cut both wires in the middle**.
+3. **Solder extension wires** to both cut ends, long enough to reach from the RAM to the amp:
+    - **RAM-side ends** → amp **inputs**
+    - **Car-side ends** → amp **outputs**
+4. Insulate every joint with heat shrink and **label every wire** (channel, in/out). You'll thank yourself later.
+5. Optional: wrap the bundle in fabric harness tape so it stays one neat loom.
+
+That took a while, but it's all on the extension, not on the car.
 
 Wire: tinned copper **1.5 mm² / 18 AWG**.
 
@@ -36,12 +48,8 @@ Wire: tinned copper **1.5 mm² / 18 AWG**.
 | **Sub R (2 Ω)** | **25 / 26** | **MTKS2** | **Hi-In F (23+ / 21−)** | **Sub Out H (29+ / 25−)** |
 | Center | 35 / 36 | MTVM | EC 2.0 Molex left (AUX L 1) | Speaker Out E (32+ / 28−) |
 
-The base amp has 6 high-level inputs, so the 7th RAM channel (center) goes in through the **Extension Card 2.0 ANALOG IN**.
+The center goes in through the Extension Card 2.0 (see [Bench prep](bench-prep.md)).
 
-### Extension Card 2.0 settings (center input)
+---
 
-- Input range: **11 V / 3.5 V** (in DSP PC-Tool, default is 30 V)
-- **Load jumper fitted** (the RAM center channel is ~25 W @ 4 Ω, about 10 V RMS)
-- `Auto Remote = Off` on the card (the main amp handles wake-up)
-
-With the 30 V range and the load jumper fitted, the amp raised an alarm and the load resistors were at risk of overheating.
+**Next step →** [Subwoofer swap](subwoofers.md)

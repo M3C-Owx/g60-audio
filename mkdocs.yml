@@ -24,9 +24,10 @@ nav:
   - Home: index.md
   - Parts & tools: parts.md
   - Part 1 – Subs + amp:
+      - Bench prep (at home): bench-prep.md
+      - RAM harness: harness.md
       - Subwoofer swap: subwoofers.md
       - Power: power.md
-      - Amp mounting: amp-mount.md
-      - RAM harness: harness.md
-      - DSP setup (subs): dsp-subs.md
+      - Amp install (in the car): amp-mount.md
+      - DSP setup: dsp-subs.md
   - Lessons learned: lessons.md

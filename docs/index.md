@@ -15,7 +15,7 @@ On paper there isn't much "premium" in it either. Harman Kardon lists the 5 Seri
 
 | | |
 |---|---|
-| Subwoofers | 2× Helix Ci5 S200FM-S2 (2 Ω, direct fit under the front seats) |
+| Subwoofers | 2× Helix Ci5 S200FM-S2 (2 Ω, direct fit under the front seats; combustion models only, the i5 has them in the doors) |
 | Amplifier / DSP | Match UP 8DSP MK2 + Extension Card 2.0 ANALOG IN |
 | Signal | Plug-and-play pass-through on the 42-pin RAM connector. **No factory wires cut** |
 | Power | 8 AWG from the 12 V post next to the 48 V battery (trunk), 60 A fuse |
@@ -32,11 +32,16 @@ The DSP amp takes all speaker outputs from the RAM as high-level inputs, re-filt
 ## Chapters
 
 1. [Parts & tools](parts.md)
-2. [Subwoofer swap](subwoofers.md)
-3. [Power](power.md)
-4. [Amp mounting](amp-mount.md)
-5. [RAM harness (42-pin bypass)](harness.md)
-6. [DSP setup for the subs](dsp-subs.md)
-7. [Lessons learned](lessons.md)
+2. [Bench prep (at home)](bench-prep.md)
+3. [RAM harness (42-pin bypass)](harness.md)
+4. [Subwoofer swap](subwoofers.md)
+5. [Power](power.md)
+6. [Amp install (in the car)](amp-mount.md)
+7. [DSP setup](dsp-subs.md)
+8. [Lessons learned](lessons.md)
 
 **Coming later:** front doors + center (FaitalPRO 4FE42 + Dayton ND25FN-4, DIY passive crossover, 3D-printed adapters) and the full tuning notes.
+
+---
+
+**Start →** [Parts & tools](parts.md)
